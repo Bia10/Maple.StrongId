@@ -35,7 +35,7 @@ jobs:
         with:
           egress-policy: audit
 
-      - uses: actions/checkout@v6 # TODO: Pin to full SHA before merging to main
+      - uses: actions/checkout@v7 # TODO: Pin to full SHA before merging to main
 
       - name: Setup .NET (global.json)
         uses: actions/setup-dotnet@v5 # TODO: Pin to full SHA before merging to main
@@ -60,7 +60,7 @@ jobs:
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
-      - uses: actions/checkout@v6 # TODO: Pin to full SHA before merging to main
+      - uses: actions/checkout@v7 # TODO: Pin to full SHA before merging to main
       - name: Setup .NET (global.json)
         uses: actions/setup-dotnet@v5 # TODO: Pin to full SHA before merging to main
         with:
@@ -90,7 +90,7 @@ jobs:
         uses: step-security/harden-runner@v2 # TODO: Pin to full SHA before merging to main
         with:
           egress-policy: audit
-      - uses: actions/checkout@v6 # TODO: Pin to full SHA before merging to main
+      - uses: actions/checkout@v7 # TODO: Pin to full SHA before merging to main
       - name: Setup .NET
         uses: actions/setup-dotnet@v5 # TODO: Pin to full SHA before merging to main
         with:
@@ -111,7 +111,7 @@ jobs:
         uses: step-security/harden-runner@v2 # TODO: Pin to full SHA before merging to main
         with:
           egress-policy: audit
-      - uses: actions/checkout@v6 # TODO: Pin to full SHA before merging to main
+      - uses: actions/checkout@v7 # TODO: Pin to full SHA before merging to main
         with:
           fetch-depth: 0 # full history for MinVer
       - name: Create tag (to set version)
@@ -143,7 +143,7 @@ jobs:
         uses: step-security/harden-runner@v2 # TODO: Pin to full SHA before merging to main
         with:
           egress-policy: audit
-      - uses: actions/checkout@v6 # TODO: Pin to full SHA before merging to main
+      - uses: actions/checkout@v7 # TODO: Pin to full SHA before merging to main
       - name: Download nuget packages
         uses: actions/download-artifact@v8 # TODO: Pin to full SHA before merging to main
         with:
